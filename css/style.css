@@ -1125,7 +1125,7 @@ footer > p {
     
 }
 
-.form-content input, textarea {
+.form-content input, #message {
     border-radius: 20px;
     border: solid 2px #F44336;
     height: 50px;

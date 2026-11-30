@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@300..700&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+        <link rel="stylesheet" href="css/style.css">
+        <title>Wafflelicious - Promotions</title>
+    </head>
+    <body>
+        <header>
+            <div class="logo">
+                <img src="images/logo.png" alt="Wafflelicious logo">
+            </div>
+            <nav class="desktop">
+                <a href="index.html">Home</a>
+                <a href="index-aboutus.html">About Us</a>
+                <a href="index-gallery.html">Gallery</a>
+                <a href="index-menu.html">Menu</a>
+                <a href="index-promotions.html">Promotions</a>
+                <a href="index-contactus.html">Contact Us</a>
+                <a href="index-order.html" class="order">
+                    <img src="images/order.png">
+                    Order Now! (₱20)
+                </a>
+            </nav>
+            <nav class="mobile">
+                <details>
+                    <summary>
+                        <img src="images/drop.png" alt="Dropdown menu">
+                    </summary>
+                        <div class="dropdown">
+                            <h2>Navigation</h2>
+                            <a href="index.html">Home</a>
+                            <a href="index-aboutus.html">About Us</a>
+                            <a href="index-gallery.html">Gallery</a>
+                            <a href="index-menu.html">Menu</a>
+                            <a href="index-promotions.html">Promotions</a>
+                            <a href="index-contactus.html">Contact Us</a>
+                            <a href="index-order.html">Order Inquiry</a>
+                    </div>
+                </details>
+            </nav>
+        </header>
+        <main>
+            <section class="page-head">
+                <div class="page-headtext">
+                    <h2>Order Inquiry</h2>
+                    <p>Your Waffloat treats are waiting!</p>
+                </div>
+            </section>
+            <section class="page-body">
+                <div class="page-bodycontain">
+                    <section class="empty-cart">
+                        <img src="images/order2.png" alt="Orde Cart">
+                        <h3 class="promoh3">Your cart is empty!</h3>
+                        <p>You haven't added any Waffloat treats to your order yet.</p>
+                        <a class="order menu-direct" href="index-menu.html">Explore our Menu</a>
+                    </section>
+                    <section class="order-checkout">
+                        <h3 class="promoh3">Complete your order!</h3>
+                        <p>One last step before enjoying your Waffloat treats!</p>
+                        <a class="order menu-direct" href="index-menu.html">Back to Menu</a>
+                        <div class="order-checkoutcontain">
+                            <div class="order-checkoutproductsummary">
+                                <h3 class="promoh3">Order Summary</h3>
+                                <p>Review your order</p>
+                                <div class="order-summaryitems" id="order-summaryitems">
+
+                                </div>
+                                <div class="order-summarytotal">
+                                    <h3>Total Items</h3>
+                                    <p class="total">₱<span class="order-itemtotal">0.00</span></p>
+                                    <h3>Subtotal</h3>
+                                    <p class="total">₱<span class="order-subtotal">0.00</span></p>
+                                </div>
+                            </div>
+                            <div class="order-checkoutcustomerinfo">
+                                <div class="order-checkoutcustomerinfo">
+                                <h3 class="promoh3">Customer Information</h3>
+                                <p>Where can we reach you?</p>
+                                <form>
+                                    <label for="fullname">Full Name</label>
+                                    <input type="text" id="fullname" placeholder="Enter your full name">
+                                    <label for="contactnumber">Contact Number</label>
+                                    <input type="text" id="contactnumber" placeholder="09XX XXX XXXX">
+                                    <label for="email">Email Address</label>
+                                    <input type="text" id="email" placeholder="Enter your email">
+                                    <label for="address">Address</label>
+                                    <input type="text" id="adddress" placeholder="Enter your Address">
+                                    <label for="order-type">Delivery / Pickup</label>
+                                    <select id="order-type">
+                                        <option value="pickup">Pickup</option>
+                                        <option value="delivery">Delivery</option>
+                                    </select>
+                                    <label for="payment-type">Payment Mode</label>
+                                    <select id="payment-type">
+                                        <option value="cod">Cash/On Delivery</option>
+                                        <option value="onlinepayment">Online Payment (coming soon)</option>
+                                    </select>
+                                    <label for="notes">Order Notes</label>
+                                    <textarea type="message" id="notes" placeholder="Type order note here..."></textarea>
+                                </form>
+                            </div>
+                        </div>
+                        <div class="order-checkoutpayment">
+                            <h3>Final Total</h3>
+                            <p>Subtotal<p>
+                            <p class="total">₱<span class="order-subtotal">0.00</span></p>
+                            <label for="applyvoucher">Apply Voucher</label>
+                            <select id="selectvoucher">
+                                <option value="voucherselect">Apply Voucher</option>
+                                <option value="">No Voucher Selected</option>
+                            </select>
+                        </div>
+
+                    </section>

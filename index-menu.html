@@ -7,7 +7,7 @@
         <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
         <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@300..700&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
         <link rel="stylesheet" href="css/style.css">
-        <title>Wafflelicious - About Us</title>
+        <title>Wafflelicious - Promotions</title>
     </head>
     <body>
         <header>
@@ -21,7 +21,7 @@
                 <a href="index-menu.html">Menu</a>
                 <a href="index-promotions.html">Promotions</a>
                 <a href="index-contactus.html">Contact Us</a>
-                <a href="#order" class="order">
+                <a href="index-order.html" class="order">
                     <img src="images/order.png">
                     Order Now! (₱20)
                 </a>
@@ -39,7 +39,7 @@
                             <a href="index-menu.html">Menu</a>
                             <a href="index-promotions.html">Promotions</a>
                             <a href="index-contactus.html">Contact Us</a>
-                            <a href="#order">Order Inquiry</a>
+                            <a href="index-order.html">Order Inquiry</a>
                     </div>
                 </details>
             </nav>
@@ -67,7 +67,7 @@
                                 </div>
                                 <div class="menu-productTextBot">
                                     <h3>P20.00</h3>
-                                    <button class="select">
+                                    <button class="select" type="button" data-product="cookies">
                                         <img src="images/select.png">
                                         <p>Select</p>
                                     </button>
@@ -85,7 +85,7 @@
                                 </div>
                                 <div class="menu-productTextBot">
                                     <h3>P20.00</h3>
-                                    <button class="select">
+                                    <button class="select" type="button" data-product="marshmallow">
                                         <img src="images/select.png">
                                         <p>Select</p>
                                     </button>
@@ -103,7 +103,7 @@
                                 </div>
                                 <div class="menu-productTextBot">
                                     <h3>P20.00</h3>
-                                    <button class="select">
+                                    <button class="select" type="button" data-product="lemon">
                                         <img src="images/select.png">
                                         <p>Select</p>
                                     </button>
@@ -121,7 +121,7 @@
                                 </div>
                                 <div class="menu-productTextBot">
                                     <h3>P20.00</h3>
-                                    <button class="select">
+                                    <button class="select" type="button" data-product="buko">
                                         <img src="images/select.png">
                                         <p>Select</p>
                                     </button>
@@ -139,7 +139,7 @@
                                 </div>
                                 <div class="menu-productTextBot">
                                     <h3>P20.00</h3>
-                                    <button class="select">
+                                    <button class="select" type="button" data-product="pineapple">
                                         <img src="images/select.png">
                                         <p>Select</p>
                                     </button>
@@ -157,7 +157,7 @@
                                 </div>
                                 <div class="menu-productTextBot">
                                     <h3>P20.00</h3>
-                                    <button class="select">
+                                    <button class="select" type="button" data-product="ube">
                                         <img src="images/select.png">
                                         <p>Select</p>
                                     </button>
@@ -196,25 +196,18 @@
                                                 <button class="product-remove">Remove</button>
                                             </div>
                                         </div>
-
                                     </div>
                                     <div class="drop-checkout">
                                         <div class="checkout-total">
                                             <h3>Total</h3>
                                             <p class="total">₱<span class="total-price">0.00</span></p>
                                         </div>
-                                        <button class="checkout-proceed">Proceed To Checkout</button>
+                                        <button class="checkout-proceed" type="button" id="proceed-checkout">Proceed To Checkout</button>
                                     </div>    
                                 </div>
                             </details>
                         </div>
                     </div>
-                    <div class="checkout-details">
-                        <div class="checkout-detailed">
-                            
-                        </div>
-                    </div>
-                    
                 </div>
             </div>
                     
