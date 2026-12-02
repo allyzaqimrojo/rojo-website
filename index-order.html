@@ -54,7 +54,7 @@
             <section class="page-body">
                 <div class="page-bodycontain">
                     <section class="empty-cart">
-                        <img src="images/order2.png" alt="Orde Cart">
+                        <img src="images/order2.png" alt="Order Cart">
                         <h3 class="promoh3">Your cart is empty!</h3>
                         <p>You haven't added any Waffloat treats to your order yet.</p>
                         <a class="order menu-direct" href="index-menu.html">Explore our Menu</a>
@@ -68,17 +68,32 @@
                                 <h3 class="promoh3">Order Summary</h3>
                                 <p>Review your order</p>
                                 <div class="order-summaryitems" id="order-summaryitems">
+                                    <!-- <template class="ordersummary-itemscardtemplate"> -->
+                                        <div class="order-summaryitemscard">
+                                            <img src="images/ubehalaya.png" alt="Ube Halaya Waffloat">
+                                            <div class="ordersummary-cardinfo">
+                                                <h3 class="product-name">Ube Halaya Waffloat</h3>
+                                                <p class="product-price"><span class="product-pricetotal">₱20.00</span> x<span class="product-quantity"> 0</span></p>
+                                            </div>
+                                            <p class="product-pricewhole">₱<span class="product-pricetotal">0.00</span></p>
+                                        </div>
+                                    <!-- </template> -->
 
                                 </div>
                                 <div class="order-summarytotal">
                                     <h3>Total Items</h3>
-                                    <p class="total">₱<span class="order-itemtotal">0.00</span></p>
+                                    <p class="total"><span class="total-itemcount">0</span> Items</p>
                                     <h3>Subtotal</h3>
                                     <p class="total">₱<span class="order-subtotal">0.00</span></p>
+                                    <label for="applyvoucher">Apply Voucher</label>
+                                    <select id="selectvoucher">
+                                        <option value="voucherselect">Apply Voucher</option>
+                                        <option value="">No Voucher Selected</option>
+                                    </select>
+                                    <button class="placeorder" id="placeorder">Place Order</button>
                                 </div>
                             </div>
                             <div class="order-checkoutcustomerinfo">
-                                <div class="order-checkoutcustomerinfo">
                                 <h3 class="promoh3">Customer Information</h3>
                                 <p>Where can we reach you?</p>
                                 <form>
@@ -89,7 +104,7 @@
                                     <label for="email">Email Address</label>
                                     <input type="text" id="email" placeholder="Enter your email">
                                     <label for="address">Address</label>
-                                    <input type="text" id="adddress" placeholder="Enter your Address">
+                                    <input type="text" id="address" placeholder="Enter your Address">
                                     <label for="order-type">Delivery / Pickup</label>
                                     <select id="order-type">
                                         <option value="pickup">Pickup</option>
@@ -105,15 +120,4 @@
                                 </form>
                             </div>
                         </div>
-                        <div class="order-checkoutpayment">
-                            <h3>Final Total</h3>
-                            <p>Subtotal<p>
-                            <p class="total">₱<span class="order-subtotal">0.00</span></p>
-                            <label for="applyvoucher">Apply Voucher</label>
-                            <select id="selectvoucher">
-                                <option value="voucherselect">Apply Voucher</option>
-                                <option value="">No Voucher Selected</option>
-                            </select>
-                        </div>
-
                     </section>
