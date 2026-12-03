@@ -1,0 +1,1 @@
+const emmptyCart = document.querySelector(".empty-cart
