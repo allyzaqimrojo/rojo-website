@@ -1,3 +1,4 @@
+    // store product information 
     const products = {
         cookies: {
             name: "Cookies and Cream Waffloat",
