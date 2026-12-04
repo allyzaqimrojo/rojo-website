@@ -647,6 +647,14 @@ nav a:hover{
     gap: 70px;
 }
 
+.contact > a {
+    text-decoration: none;
+    font-family: "Fredoka", sans-serif;
+    font-weight: 600;
+    width: max-content;
+    margin-top: 10px;
+}
+
 
 footer {
     background-color: #713F2B;
@@ -1245,6 +1253,27 @@ footer > p {
     margin-bottom: 10px;
 }
 
+    #tenOff, #b1t1 {
+        scroll-margin-top: 350px;
+    }
+
+    @keyframes product-highlight {
+        0% {
+            transform: scale(1);
+        }
+        50% {
+            transform: scale(1.04);
+        }
+        100% {
+            transform: scale(1);
+        }
+    }
+
+    #b1t1:target, #tenOff:target {
+        animation: product-highlight 1s ease;
+    }
+
+
 .promoh3 {
     font-family: "Fredoka", sans-serif;
     font-size: 30px;
@@ -1494,6 +1523,26 @@ footer > p {
     margin-bottom: 200px;
     border: solid 3px #713F2B;
 
+}
+
+#best-ube, #best-marshmallow {
+    scroll-margin-top: 250px;
+}
+
+@keyframes product-highlight {
+    0% {
+        transform: scale(1);
+    }
+    50% {
+        transform: scale(1.04);
+    }
+    100% {
+        transform: scale(1);
+    }
+}
+
+#best-ube:target, #best-marshmallow:target {
+    animation: product-highlight 1s ease;
 }
 
 
