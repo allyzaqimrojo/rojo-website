@@ -6,6 +6,7 @@ let redeemedVouchers = JSON.parse(localStorage.getItem("redeemedVouchers")) || [
 
 
 
+
 redeemButtons.forEach(button => {
     button.addEventListener("click", () => {
         const voucherCode = button.dataset.voucher;

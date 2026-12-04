@@ -11,6 +11,8 @@ const placeOrderButton = document.querySelector("#placeorder");
 const orderType = document.querySelector("#order-type");
 const address = document.querySelector("#address");
 
+const orderSuccess = document.querySelector(".order-success");
+
 // require an address only for delivery orders
 orderType.addEventListener("change", () => {
     address.required = orderType.value === "delivery";
@@ -21,7 +23,13 @@ placeOrderButton.addEventListener("click", () => {
     if (!customerForm.reportValidity()) {
         return;
     }
-    console.log("info is valid");
+    // clear saved order information after successful checkout
+    localStorage.removeItem("cart");
+    localStorage.removeItem("redeemedVouchers");
+    localStorage.removeItem("selectedVoucher");
+    // display order confirmation
+    orderCheckout.style.display = "none";
+    orderSuccess.style.display = "flex";
 });
 
 // display appropriate section based on cart status 

@@ -1934,6 +1934,25 @@ footer > p {
     grid-column: span 2;
 }
 
+.order-success {
+    display: none;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    padding: 40px;
+    background-color: #FFFDD0;
+    border: 3px solid #F44336;
+    border-radius: 30px;
+}
+
+.order-success p, .order-success h3 {
+    margin-bottom: 0;
+}
+
+.order-success a {
+    margin-top: 20px;
+}
+
 
 
 @media screen and (max-width: 768px) {
