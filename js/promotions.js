@@ -13,12 +13,14 @@ redeemButtons.forEach(button => {
         const voucherMessage = button.nextElementSibling;
         const today = new Date().toISOString().split("T")[0];
         if (today > expirationDate) {
-            voucherMessage.textContent = "Voucher has expired";
+            button.textContent = "Voucher Expired";
+            button.disabled = true;
             return;
         }
         const alreadyRedeemed = redeemedVouchers.some(voucher => voucher.code === voucherCode);
         if (alreadyRedeemed) {
-            voucherMessage.textContent = "Voucher already redeeemed";
+            button.textContent = "Voucher already redeemed";
+            button.disabled = true;
             return;
         }
         redeemedVouchers.push ({
@@ -26,6 +28,7 @@ redeemButtons.forEach(button => {
             expiration: expirationDate
         });
         localStorage.setItem("redeemedVouchers", JSON.stringify(redeemedVouchers));
-        voucherMessage.textContent = "Voucher redeemed successfully!";
+        button.textContent = "Voucher redeemed successfully!";
+        button.disabled = true;
     });
 })

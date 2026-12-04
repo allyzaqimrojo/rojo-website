@@ -78,8 +78,61 @@ function displayOrderSummary() {
     orderSubtotal.textContent = totalPrice.toFixed(2);
 }
 
+// calculate voucher discount
+function calculateDiscount(voucher, subtotal, itemCount) {
+    let discount = 0;
+    if (voucher === "WAFFLE10FF") {
+        discount = subtotal * 0.10;
+    }
+    else if (voucher === "WAFFLEB1T1") {
+        discount = Math.floor(itemCount / 2) * 20;
+    }
+    return discount;
+}
+
+// update final order subtotal 
+function updateSubtotal() {
+    let totalItems = 0;
+    let subtotal = 0;
+    cart.forEach(item =>{
+        const product = products[item.id];
+        totalItems += item.quantity;
+        subtotal += product.price * item.quantity;
+    });
+    const selectedVoucher = voucherDropdown.value;
+    const discount = calculateDiscount(selectedVoucher, subtotal, totalItems);
+    orderSubtotal.textContent = (subtotal - discount).toFixed(2);
+}
+
+
 // select total item count and subtotal 
 const totalItemCount = document.querySelector(".total-itemcount");
 const orderSubtotal = document.querySelector(".order-subtotal");
 
+// retrieve redeeemed and previously selected vouchers 
+const redeemedVouchers = JSON.parse(localStorage.getItem("redeemedVouchers")) || [];
+const voucherDropdown = document.querySelector("#selectvoucher");
+const savedVoucher = localStorage.getItem("selectedVoucher");
+
+// update subtotal when voucher is selected
+voucherDropdown.addEventListener("change", () => {
+    localStorage.setItem("selectedVoucher", voucherDropdown.value);
+    updateSubtotal();
+});
+
+// display redeemed vouchers in order summary 
+function displayVouchers() {
+    redeemedVouchers.forEach(voucher => {
+        const option = document.createElement("option");
+        option.value = voucher.code;
+        option.textContent = voucher.code;
+        voucherDropdown.appendChild(option);
+    });
+    if (savedVoucher) {
+        voucherDropdown.value = savedVoucher;
+    }
+}
+
+displayVouchers();
 displayOrderSummary();
+updateSubtotal();
