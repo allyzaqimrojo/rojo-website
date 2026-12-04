@@ -101,6 +101,10 @@ cardFlavor.forEach(card => {
             card.classList.remove("active");
         });
         card.classList.add("active");
+        headGallery.scrollIntoView({
+            behavior: "smooth",
+            block: "start"
+        });
     });
     
 });

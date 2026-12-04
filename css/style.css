@@ -1450,6 +1450,7 @@ footer > p {
     font-size: 30px;
     margin-top: 0;
     margin-bottom: 0;
+    scroll-margin-top: 110px;
 }
 .gallery-head {
     background-color:#FF4A37;
