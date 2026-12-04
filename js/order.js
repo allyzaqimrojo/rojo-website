@@ -5,6 +5,25 @@ const orderCheckout = document.querySelector(".order-checkout");
 // retrieve the saved cart from local storage
 const cart = JSON.parse(localStorage.getItem("cart")) || [];
 
+// select customer information fields 
+const customerForm = document.querySelector("#customer-form");
+const placeOrderButton = document.querySelector("#placeorder");
+const orderType = document.querySelector("#order-type");
+const address = document.querySelector("#address");
+
+// require an address only for delivery orders
+orderType.addEventListener("change", () => {
+    address.required = orderType.value === "delivery";
+});
+
+// validate customer information before placing an order 
+placeOrderButton.addEventListener("click", () => {
+    if (!customerForm.reportValidity()) {
+        return;
+    }
+    console.log("info is valid");
+});
+
 // display appropriate section based on cart status 
 function displayOrderPage() {
     if (cart.length === 0) {
@@ -16,7 +35,6 @@ function displayOrderPage() {
         orderCheckout.style.display = "flex";
     }
 }
-
 displayOrderPage();
 
 // store product information 
