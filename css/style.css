@@ -1525,7 +1525,7 @@ footer > p {
 
 }
 
-#best-ube, #best-marshmallow {
+#best-ube, #best-marshmallow, #limited-lemon {
     scroll-margin-top: 250px;
 }
 
@@ -1541,7 +1541,7 @@ footer > p {
     }
 }
 
-#best-ube:target, #best-marshmallow:target {
+#best-ube:target, #best-marshmallow:target, #limited-lemon:target {
     animation: product-highlight 1s ease;
 }
 
