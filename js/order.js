@@ -30,6 +30,10 @@ placeOrderButton.addEventListener("click", () => {
     // display order confirmation
     orderCheckout.style.display = "none";
     orderSuccess.style.display = "flex";
+    orderSuccess.scrollIntoView({
+        behavior: "smooth",
+        block: "start",
+    });
 });
 
 // display appropriate section based on cart status 

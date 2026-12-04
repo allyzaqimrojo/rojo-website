@@ -1952,6 +1952,7 @@ footer > p {
     background-color: #FFFDD0;
     border: 3px solid #F44336;
     border-radius: 30px;
+    scroll-margin-top: 300px;
 }
 
 .order-success p, .order-success h3 {
