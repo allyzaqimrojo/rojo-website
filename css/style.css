@@ -960,14 +960,17 @@ footer > p {
     height: auto;
 }
 
-.about-bodytext2 p:nth-child(even){
+.special p.special-title  {
     color:#E8322B;
-
+    margin-bottom: 0;
 }
 
-.about-bodytext2 h3 {
+.about-special h3 {
     text-align: center;
-    
+}
+
+.special p {
+    text-align: center;
 }
 
 .about-faq, .form, .gallery-box {
