@@ -1386,6 +1386,12 @@ footer > p {
     border-radius: 10px;
     padding: 10px;
     box-sizing: border-box;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.flav-card.active {
+    transform: translateY(-5px);
 }
 
 .flav-card img {
@@ -1394,6 +1400,7 @@ footer > p {
     border-radius: 10px 10px 0px 0px;
     margin: -10px -10px -10px -10px;
     border: solid 3px #F44336;
+
 }
 
 .flav-card h3 {
@@ -1410,6 +1417,7 @@ footer > p {
     overflow: hidden;
     flex: 1;
     min-width: 0;
+    scroll-behavior: smooth;
 }
 
 .gallery-slide {
