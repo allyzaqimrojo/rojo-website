@@ -85,16 +85,17 @@
                                 <p>Send us a message and we'll get back to you as soon as possible!</p>
                             </div>
                             <div class="form-content">
-                                <form>
+                                <form id="contact-form">
                                     <label for="name">Name</label>
-                                    <input type="text" id="name" placeholder="Your Name">
+                                    <input type="text" id="name" placeholder="Your Name" required>
                                     <label for="email">Email</label>
-                                    <input type="email" id="email" placeholder="your.email@gmail.com">
+                                    <input type="email" id="email" placeholder="your.email@gmail.com" required>
                                     <label for="subject">Subject</label>
-                                    <input type="text" id="subject" placeholder="Enter Subject">
+                                    <input type="text" id="subject" placeholder="Enter Subject" required>
                                     <label for="message">Message</label>
-                                    <textarea id="message" placeholder="Type here..."></textarea>
+                                    <textarea id="message" placeholder="Type here..." required></textarea>
                                     <button type="submit">Send Now</button>
+                                    <p id="form-message"></p>
                                 </form>
                             </div>
                         </div>
@@ -142,5 +143,6 @@
             </div>
             <p>© 2026 Allyza Qim C. Rojo</p>
         </footer>
+    <script src="js/contact.js"></script>
     </body>
 </html>
