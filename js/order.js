@@ -19,7 +19,8 @@ orderType.addEventListener("change", () => {
 });
 
 // validate customer information before placing an order 
-placeOrderButton.addEventListener("click", () => {
+placeOrderButton.addEventListener("click", (e) => {
+    e.preventDefault();
     if (!customerForm.reportValidity()) {
         return;
     }
