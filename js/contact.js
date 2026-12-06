@@ -10,4 +10,3 @@ contactForm.addEventListener("submit", function(event) {
 
 });
 
-// update button and text after submission
